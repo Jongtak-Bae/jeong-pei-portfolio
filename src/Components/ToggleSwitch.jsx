@@ -21,7 +21,7 @@ export function ToggleSwitch({ label, defaultState = false, onChange }) {
         aria-checked={isOn}
         onClick={handleToggle}
         className={cn(
-          "relative bg-toggle-base-bg items-center inline-flex h-8 w-14 cursor-pointer rounded-full border-2 border-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
+          "relative bg-toggle-base-bg items-center inline-flex h-7 w-14 cursor-pointer rounded-full border-2 border-transparent focus-visible:outline-2 focus-visible:outline-offset-2",
           //   isOn
           //     ? "bg-bg-success  focus-visible:outline-border-brand"
           //     : "bg-toggle-base-bg focus-visible:outline-border-brand-accent",
@@ -32,15 +32,15 @@ export function ToggleSwitch({ label, defaultState = false, onChange }) {
 
         <motion.div
           className={cn(
-            "grid place-items-center pointer-events-none h-6 w-6 rounded-full bg-bg-neutral-secondary shadow-lg ring-0",
+            "grid place-items-center pointer-events-none h-5 w-6 rounded-full bg-bg-neutral-secondary shadow-lg ring-0",
             isOn ? "translate-x-6" : "translate-x-1",
           )}
           layout
         >
           {isOn ? (
-            <Moon size={"20px"} color="var(--color-text-secondary)" />
+            <Moon size={"12px"} color="var(--color-text-secondary)" />
           ) : (
-            <Sun size={"20px"} color="var(--color-text-secondary)" />
+            <Sun size={"12px"} color="var(--color-text-secondary)" />
           )}
         </motion.div>
       </button>

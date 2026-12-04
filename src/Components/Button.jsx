@@ -1,6 +1,9 @@
-export function Button({ label, variant = "primary", index, handleClick }) {
-  const baseClasses =
-    "bg-bg-brand text-text-on-brand border border-border-brand";
+export function Button({
+  label,
+  variant = "primary",
+  disabled = false,
+  handleClick,
+}) {
   const variantClasses = {
     primary: "bg-bg-brand text-text-on-brand hover:bg-bg-brand-hover  border border-border-brand focus-visible:outline-border-brand ",
     secondary: "text-text-primary hover:bg-bg-neutral-primary border border-border-brand-accent focus-visible:outline-border-brand-accent",
@@ -20,6 +23,7 @@ export function Button({ label, variant = "primary", index, handleClick }) {
         `}
       key={label}
       type="button"
+      disabled={disabled}
       onClick={handleClick}
     >
       {label}

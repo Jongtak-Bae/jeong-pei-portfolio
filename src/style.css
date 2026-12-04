@@ -4,11 +4,17 @@
 body {
   min-width: 320px;
   margin: 0;
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-family: 'Andale Mono', Roboto, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   @apply bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200;
   min-height: 100vh;
+}
+
+.dot-grid-background {
+  background-image: url("./assets/grid-pattern.svg");
+  background-repeat: repeat;
+  background-size: 100px 100px;
 }
 
 @theme {
@@ -56,6 +62,9 @@ body {
 --color-obsidian: #1C1C1C;
 --color-midnight: #000000;
 
+--color-cream-d: #121211;
+--color-cream: #F1F0EC;
+
 
 
   /* ------------------------------------------------------------
@@ -72,11 +81,12 @@ body {
 --color-bg-info: var(--color-blue);
 --color-bg-neutral-primary: var(--color-eggshell);
 --color-bg-neutral-secondary: var(--color-snow);
+--color-bg-accent: var(--color-cream);
 --color-bg-disabled: var(--color-smoke);
 /* Text Colors */
 --color-text-brand: var(--color-cilantro);
 --color-text-on-brand: var(--color-midnight);
---color-text-primary: var(--color-midnight);
+--color-text-primary: var(--color-obsidian);
 --color-text-secondary: var(--color-charcoal);
 --color-text-danger: var(--color-brick);
 --color-text-disabled: var(--color-stone);
@@ -92,7 +102,7 @@ body {
 /* Icon Colors */
 --color-icon-brand: var(--color-emerald);
 
---color-toggle-base-bg: var(--color-storm);
+--color-toggle-base-bg: var(--color-stone);
 
 
 }
@@ -113,6 +123,7 @@ body {
 
 --color-bg-neutral-primary: var(--color-midnight);
 --color-bg-neutral-secondary: var(--color-obsidian);
+--color-bg-accent: var(--color-cream-d);
 --color-bg-disabled: var(--color-obsidian);
 /* Text Colors */
 --color-text-on-brand: var(--color-midnight);
@@ -130,6 +141,35 @@ body {
 --color-border-disabled: var(--color-charcoal);
 
 
---color-toggle-base-bg: var(--color-stone);
+--color-toggle-base-bg: var(--color-bg-brand);
 
+}
+
+.component-playground-light {
+  --color-bg-brand: var(--color-shield);
+  --color-bg-brand-hover: var(--color-emerald-tint);
+  --color-bg-inverse: var(--color-obsidian);
+  --color-bg-success: var(--color-cilantro);
+  --color-bg-success-subtle: var(--color-mint);
+  --color-bg-danger: var(--color-brick);
+  --color-bg-warning: var(--color-yellow);
+  --color-bg-info: var(--color-blue);
+  --color-bg-neutral-primary: var(--color-eggshell);
+  --color-bg-neutral-secondary: var(--color-snow);
+  --color-bg-accent: var(--color-cream);
+  --color-bg-disabled: var(--color-smoke);
+  --color-text-brand: var(--color-cilantro);
+  --color-text-on-brand: var(--color-midnight);
+  --color-text-primary: var(--color-obsidian);
+  --color-text-secondary: var(--color-charcoal);
+  --color-text-danger: var(--color-brick);
+  --color-text-disabled: var(--color-stone);
+  --color-text-quaternary: var(--color-snow);
+  --color-border-brand: var(--color-emerald);
+  --color-border-brand-accent: var(--color-midnight);
+  --color-border-neutral: var(--color-storm);
+  --color-border-danger: var(--color-brick);
+  --color-border-disabled: var(--color-stone);
+  --color-icon-brand: var(--color-emerald);
+  --color-toggle-base-bg: var(--color-stone);
 }
